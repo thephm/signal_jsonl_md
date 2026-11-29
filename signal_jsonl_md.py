@@ -14,7 +14,7 @@ from datetime import date, datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-sys.path.insert(0, str(ROOT.parent / "hal"))
+sys.path.insert(0, str(ROOT.parent / "hal_py"))
 sys.path.insert(0, str(ROOT.parent / "message_md"))
 
 import config
