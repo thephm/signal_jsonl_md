@@ -2,7 +2,7 @@
 
 `signal_jsonl_md.py` converts a Signal Android data export into per-day Markdown conversation files for an Obsidian vault. It reads Signal's `main.jsonl` and media files directly, so a separate CSV export and manual attachment download are not needed.
 
-The converter handles the export parsing and builds `message_md` message objects. Shared code owns the Markdown format, conversation grouping, settings, and command-line behavior. It uses `hal`'s `Person` model and the `Chat.md` format from `hal_md`. It does not use code from `signal_sqlite_md`.
+The converter handles the export parsing and builds `message_md` message objects. Shared code owns the Markdown format, conversation grouping, settings, and command-line behavior. It uses `hal_py`'s `Person` model and the `Chat.md` format from `hal_md`. It does not use code from `signal_sqlite_md`.
 
 ## Export data from Signal
 
@@ -23,7 +23,7 @@ The converter supports export version `"1"`. The export schema described here is
 
 ## Run
 
-The script uses the sibling `hal` and `message_md` repositories. Keep this repository alongside them, then run:
+The script uses the sibling `hal_py` and `message_md` repositories. Keep this repository alongside them, then run:
 
 ```powershell
 python signal_jsonl_md.py -s "C:\path\to\export" -c "C:\path\to\config" -o "C:\path\to\vault" -m my-slug

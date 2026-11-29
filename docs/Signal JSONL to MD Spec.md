@@ -4,7 +4,7 @@ Oct 9, 2026 · @Bob
 
 ## Overview
 
-A new script, `signal_jsonl_md.py`, converts Signal Android's native export (`main.jsonl` plus `files/`) into the same per-day Markdown files that `signal_sqlite_md` produces today. It reuses code from `message_md`, `hal` (the `Person` class) and `hal_md`, and nothing from the `signal_sqlite_md` repo, which this tool is meant to replace. Only the parsing layer is new.
+A new script, `signal_jsonl_md.py`, converts Signal Android's native export (`main.jsonl` plus `files/`) into the same per-day Markdown files that `signal_sqlite_md` produces today. It reuses code from `message_md`, `hal_py` (the `Person` class) and `hal_md`, and nothing from the `signal_sqlite_md` repo, which this tool is meant to replace. Only the parsing layer is new.
 
 **Goals**
 
@@ -55,9 +55,9 @@ Conventions seen in the sample:
 
 ## Changes to shared code
 
-The tool needs small additions to `hal` and `message_md`, each following a pattern already in `config.py`.
+The tool needs small additions to `hal_py` and `message_md`, each following a pattern already in `config.py`.
 
-**`hal`**
+**`hal_py`**
 
 - `socials.py`: add `signal_aci` to `Socials`, including its `__str__`.
 
